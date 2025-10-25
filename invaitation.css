@@ -1,0 +1,20 @@
+/* Write code below 💖 */
+div#invite-wrapper{
+  width: 60%;
+  padding: 25px;
+  background-color: rgb(80, 188, 215);
+  color: rgb(4, 6, 5);
+}
+h1{
+  font-family: cursive, sans-serif;
+  text-align: center;
+}
+
+div#invite-text{
+  width: 85%;
+}
+
+p#itinerary{
+  text-align: center;
+}
+
